@@ -1,4 +1,5 @@
  Projeto Controle Financeiro
+ ![alt text](image.png)
 
 # Descrição
 
@@ -73,5 +74,3 @@ O gráfico organiza as despesas por categoria, permitindo visualizar onde estão
 
 Projeto desenvolvido por Thiago Vinicius Alves de Aguiar como prática de manipulação do DOM, eventos, lógica de programação, criação de gráficos e desenvolvimento de interfaces utilizando JavaScript puro.
 
-
-![alt text](image.png)

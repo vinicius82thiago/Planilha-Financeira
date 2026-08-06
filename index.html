@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Planilha financeira</title>
+
+    <link rel="stylesheet" href="../controle-financeiro/assets/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>Planilha financeira</h1>
+    <p>Desenvolvido para treinar habilidades de Front End jr</p>
+</header>
+
+
+<main>
+
+    <section class="resumo">
+
+        <div class="card">
+            <h3>Saldo atual</h3>
+            <p id="saldo">R$ 0,00</p>
+        </div>
+
+        <div class="card">
+            <h3>Receitas</h3>
+            <p id="receitas">R$ 0,00</p>
+        </div>
+
+        <div class="card">
+            <h3>Despesas</h3>
+            <p id="despesas">R$ 0,00</p>
+        </div>
+
+    </section>
+
+
+
+    <section class="container">
+
+        <h2>Nova movimentação</h2>
+
+        <form id="formulario">
+
+            <div>
+                <label for="tipo">Tipo</label>
+                <select id="tipo">
+                    <option value="receita">Receita</option>
+                    <option value="despesa">Despesa</option>
+                </select>
+            </div>
+
+
+            <div>
+                <label for="categoria">Categoria</label>
+
+                <select id="categoria">
+                    <option value="Salário">Salário</option>
+                    <option value="Alimentação">Alimentação</option>
+                    <option value="Conta de Luz">Conta de Luz</option>
+                    <option value="Conta de Agua">Conta de Agua</option>
+                    <option value="Transporte">Transporte</option>
+                    <option value="Lazer">Lazer</option>
+                    <option value="Outros">Outros</option>
+                </select>
+            </div>
+
+
+            <div>
+                <label for="valor">Valor</label>
+                <input 
+                    type="number" 
+                    id="valor"
+                    placeholder="ex: 150,00"
+                    min="0.01"
+                    step="0.01"
+                    required
+                >
+            </div>
+
+
+            <div>
+                <label for="data">Data</label>
+                <input 
+                    type="date"
+                    id="data"
+                    required
+                >
+            </div>
+
+
+            <div class="campo-grande">
+
+                <label for="descricao">Descrição</label>
+
+                <input 
+                    type="text"
+                    id="descricao"
+                    placeholder="Ex: Conta de luz"
+                    required
+                >
+
+            </div>
+
+
+            <button type="submit">
+                Adicionar
+            </button>
+
+        </form>
+
+    </section>
+
+
+
+
+    <section class="container">
+
+        <div class="topo-lista">
+
+            <h2>Movimentações</h2>
+
+            <select id="filtro">
+                <option value="todos">Todos</option>
+                <option value="receita">Receitas</option>
+                <option value="despesa">Despesas</option>
+            </select>
+
+        </div>
+
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Data</th>
+                    <th>Descrição</th>
+                    <th>Categoria</th>
+                    <th>Tipo</th>
+                    <th>Valor</th>
+                    <th>Ações</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody id="lista">
+
+            </tbody>
+
+        </table>
+
+
+    </section>
+
+
+
+
+    <section class="container grafico">
+
+        <h2>Gastos por categoria</h2>
+
+        <canvas id="grafico"></canvas>
+
+    </section>
+
+
+</main>
+
+
+
+<script src="../controle-financeiro/assets/app.js"></script>
+
+
+<footer>
+    <p>Projeto desenvolvido para estudos de Front-End. Thiago  Aguiar
+    </p>
+</footer>
+</body>
+
+</html>

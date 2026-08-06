@@ -1,0 +1,249 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: #A9A9A9;
+    color: #474a51;
+    min-height: 100vh;
+}
+
+header {
+    height: 80px;
+    font-size: 16px;
+    padding: 15px;
+    color: blue;
+    background: #333;
+    border-bottom: 1px solid #AEB4BC;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 600;
+
+}
+
+header p {
+    font-size: 16px;
+    color: #d3d3d3;
+}
+
+main {
+   
+    max-width: 1100px;
+    margin: auto;
+    padding: 12px 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto 1fr;
+    gap: 12px;
+}
+
+.resumo {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.card,
+.container {
+    background: #D1D5DB;
+    border: 1px solid #AEB4BC;
+    border-radius: 18px;
+}
+
+.card {
+    padding: 12px;
+}
+
+.card h3 {
+    font-size: 20px;
+    color: blue;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.card p {
+    font-family: Consolas, monospace;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+#receitas {
+    color: #0F6B52;
+}
+
+#despesas {
+    color: #B33F3F;
+}
+
+.container {
+    padding: 15px;
+}
+
+.container h2 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+#formulario {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+#formulario .campo-grande {
+    grid-column: 1 / -1;
+}
+
+#formulario label {
+    font-size: 10px;
+    color: #6B6B6B;
+}
+
+#formulario input,
+#formulario select {
+    width: 100%;
+    height: 34px;
+    padding: 6px 8px;
+    border: 1px solid #AEB4BC;
+    border-radius: 12px;
+    font-size: 14px;
+    background: #F1F3F5;
+}
+
+#formulario button {
+    grid-column: 1 / -1;
+    height: 34px;
+    border: none;
+    border-radius: 12px;
+    background: #1C1C1E;
+    color: white;
+    cursor: pointer;
+}
+
+#formulario button:hover {
+    background: #333;
+}
+
+.topo-lista {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.topo-lista h2 {
+    margin: 0;
+}
+
+.topo-lista select {
+    padding: 5px 8px;
+    border: 1px solid #AEB4BC;
+    border-radius: 12px;
+    background: #F1F3F5;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th {
+    text-align: left;
+    color: #6B6B6B;
+    font-size: 14px;
+    padding: 6px;
+    border-bottom: 1px solid #AEB4BC;
+}
+
+td {
+    padding: 7px 6px;
+    border-bottom: 1px solid #BFC3C9;
+}
+
+td:last-child {
+    text-align: right;
+}
+
+td.receita {
+    color: #0F6B52;
+}
+
+td.despesa {
+    color: #B33F3F;
+}
+
+.acoes {
+    display: flex;
+    gap: 5px;
+    justify-content: flex-end;
+}
+
+.btn-editar,
+.btn-excluir {
+    border: none;
+    padding: 4px 8px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-editar {
+    background: #FFD166;
+}
+
+.btn-excluir {
+    background: #B33F3F;
+    color: white;
+}
+
+.grafico {
+    grid-column: 1 / -1;
+    height: 350px;
+}
+
+.grafico canvas {
+    max-height: 250px;
+}
+
+
+@media(max-width:640px) {
+
+    body {
+        overflow: auto;
+    }
+
+    main {
+        display: block;
+        height: auto;
+    }
+
+    .resumo {
+        grid-template-columns: 1fr;
+    }
+
+    #formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        margin-bottom: 15px;
+    }
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: white;
+    border-top: 1px solid #AEB4BC;
+}
